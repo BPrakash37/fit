@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="apple-touch-icon.png" width="96" alt="Fitbit Air dashboard icon">
+  <img src="cards/logo.svg" width="96" alt="Fitbit Air Dashboard logo">
 </p>
 
 <h1 align="center">Fitbit Air Dashboard</h1>
@@ -7,11 +7,19 @@
 <p align="center">A free, WHOOP-style dashboard for your Fitbit Air: Recovery, Strain, Sleep, Stress, Readiness and Body age, updated every hour.</p>
 
 <p align="center">
-  <a href="https://bprakash37.github.io/fit/"><img src="https://img.shields.io/badge/Try_now-Open_the_dashboard-30d158?style=for-the-badge" alt="Try now"></a>
+  <a href="https://bprakash37.github.io/fit/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="cards/try-dark.svg">
+      <img src="cards/try-light.svg" width="564" alt="Try now: open the Fitbit Air Dashboard">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fscript.google.com%2Fmacros%2Fs%2FAKfycbwYQu36QpfjS02j-u6a9WRsM7adSjk140ue4J_cVmn6kfwxjx4zwY9p9dx5ixmNshY%2Fexec&cacheSeconds=300" alt="Registered users">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/users-dark.svg">
+    <img src="cards/users-light.svg" width="564" alt="Places taken">
+  </picture>
 </p>
 
 ## How to start
@@ -38,7 +46,7 @@ On iPhone, open the link in Safari and use **Share → Add to Home Screen** for 
 - Access to Google Health is **read-only**. The dashboard can't change or delete anything.
 - Health data is never sold, shared or sent anywhere else.
 - **Leave any time:** Settings → *Disconnect and delete my data* revokes access and deletes everything stored for you.
-- The user counter above only counts anonymous random IDs. No names or emails are stored.
+- The places counter above only counts anonymous random IDs, and refreshes every hour. No names or emails are stored.
 
 Full details: [privacy policy](https://bprakash37.github.io/fitbit-dashboard-privacy/).
 
